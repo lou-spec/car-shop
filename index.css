@@ -1,0 +1,66 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    background: rgba(248, 152, 42, 0.25);
+}
+
+/* Dark mode (global)
+   O tema é controlado pela classe .dark em <html> (ver theme.js).
+   Estes overrides funcionam com Tailwind CDN sem precisar refazer o HTML todo.
+*/
+
+.dark body {
+    background-color: rgb(2 6 23); /* slate-950 */
+    color: rgb(226 232 240); /* slate-200 */
+}
+
+.dark ::selection {
+    background: rgba(248, 152, 42, 0.35);
+}
+
+.dark .bg-white {
+    background-color: rgb(2 6 23);
+}
+
+.dark .bg-slate-50 {
+    background-color: rgb(15 23 42); /* slate-900-ish */
+}
+
+.dark .bg-slate-100 {
+    background-color: rgb(30 41 59);
+}
+
+.dark .text-slate-900 {
+    color: rgb(241 245 249);
+}
+
+.dark .text-slate-800,
+.dark .text-slate-700 {
+    color: rgb(226 232 240);
+}
+
+.dark .text-slate-600,
+.dark .text-slate-500 {
+    color: rgb(148 163 184);
+}
+
+.dark .border-slate-200,
+.dark .border-slate-100 {
+    border-color: rgb(51 65 85);
+}
+
+.dark .ring-slate-200,
+.dark .ring-slate-100 {
+    --tw-ring-color: rgb(51 65 85);
+}
+
+.dark .shadow-sm {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}

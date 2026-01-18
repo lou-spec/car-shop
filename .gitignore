@@ -1,0 +1,25 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Env / secrets
+.env
+.env.*
+
+# PHP / caches
+*.cache
+.phpunit.result.cache
+
+# Node (if ever added)
+node_modules/
+
+# Composer vendor (not used here, but safe)
+vendor/
+
+# XAMPP / local
+*.pid
